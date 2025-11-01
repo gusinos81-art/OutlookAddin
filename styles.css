@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 15px;
+}
+h2 {
+    color: #0078D4;
+}
+label {
+    display: inline-block;
+    width: 120px;
+}
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #0078D4;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #005A9E;
+}
+#resultado {
+    margin-top: 15px;
+    font-size: 14px;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Organizador de Correos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h2>Organizar Correos</h2>
+<label>Criterio:</label>
+<select id="criterio">
+  <option value="año">Año</option>
+  <option value="remitente">Remitente</option>
+  <option value="proyecto">Proyecto</option>
+  <option value="tecnica">Técnica</option>
+</select>
+<br><br>
+<label>Fecha inicio:</label>
+<input type="date" id="fechaInicio">
+<br><br>
+<label>Fecha fin:</label>
+<input type="date" id="fechaFin">
+<br><br>
+<button id="previewButton">Previsualizar</button>
+<button id="runButton">Ejecutar</button>
+<div id="resultado"></div>
+<script src="taskpane.js"></script>
+</body>
+</html>
